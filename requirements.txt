@@ -1,0 +1,156 @@
+# Hiver AI Intern Assignment - Requirements
+
+# CORE REQUIREMENT: No external packages needed!
+# This project uses only Python standard library:
+# - dataclasses
+# - csv
+# - re
+# - collections
+# - json
+# - hashlib
+# - random
+# - math
+
+# The base assignment works with ZERO dependencies.
+# All code is written using Python standard library only.
+
+# ============================================================================
+# OPTIONAL EXTENSIONS (For Production Use)
+# ============================================================================
+
+# If you want to extend the assignment with additional features,
+# uncomment the packages below:
+
+# ---- LLM Integration ----
+# Uncomment to use Claude API instead of rule-based classifier
+# anthropic==0.25.0
+
+# ---- Dense Embeddings ----
+# Uncomment to use semantic embeddings instead of keyword matching
+# sentence-transformers==2.2.2
+# torch==2.0.0  # (dependency for sentence-transformers)
+
+# ---- Data Analysis ----
+# Uncomment to analyze results in pandas
+# pandas==2.1.0
+
+# ---- Database ----
+# Uncomment to persist results to database
+# sqlalchemy==2.0.0
+
+# ---- API Server ----
+# Uncomment to deploy as REST API
+# fastapi==0.104.0
+# uvicorn==0.24.0
+
+# ---- Jupyter Notebook ----
+# Uncomment to use Jupyter notebooks
+# jupyter==1.0.0
+# ipykernel==6.26.0
+
+# ---- Testing ----
+# Uncomment for advanced testing framework
+# pytest==7.4.0
+# pytest-cov==4.1.0
+
+# ============================================================================
+# HOW TO USE THIS FILE
+# ============================================================================
+
+# BASE ASSIGNMENT (No installation needed):
+#   1. Create venv: python -m venv venv
+#   2. Activate: source venv/bin/activate
+#   3. Run: python src/main.py
+#   Done! (No pip install needed)
+
+# WITH EXTENSIONS (Optional):
+#   1. Uncomment desired packages
+#   2. Run: pip install -r requirements.txt
+#   3. Update code to use new packages
+#   4. Run: python src/main.py
+
+# ============================================================================
+# PYTHON VERSION
+# ============================================================================
+
+# Requires: Python 3.8 or higher
+# Tested on: Python 3.9, 3.10, 3.11
+# Python 3.12 also supported
+
+# Check your version:
+#   python --version
+
+# ============================================================================
+# INSTALLATION INSTRUCTIONS
+# ============================================================================
+
+# Step 1: Create virtual environment
+#   python -m venv venv
+
+# Step 2: Activate virtual environment
+#   # On Mac/Linux:
+#   source venv/bin/activate
+#   
+#   # On Windows PowerShell:
+#   venv\Scripts\activate
+#   
+#   # On Windows CMD:
+#   venv\Scripts\activate.bat
+
+# Step 3: Install packages (if any are uncommented)
+#   pip install -r requirements.txt
+
+# Step 4: Run the code
+#   python src/main.py
+
+# ============================================================================
+# TROUBLESHOOTING
+# ============================================================================
+
+# Q: Do I need to install anything?
+# A: No! The base assignment uses only Python standard library.
+
+# Q: I want to use Claude API, what do I do?
+# A: 1. Uncomment: anthropic==0.25.0
+#    2. Run: pip install -r requirements.txt
+#    3. Update code in src/part_a.py to use Anthropic client
+#    4. Set ANTHROPIC_API_KEY environment variable
+#    5. Run: python src/main.py
+
+# Q: What if pip install fails?
+# A: You don't need external packages for the base assignment!
+#    Just run without them. Base code works with standard library only.
+
+# Q: Can I use different versions?
+# A: Yes, but 1-2 versions difference should be fine.
+#    Exact versions are pinned for reproducibility.
+
+# Q: I'm on Mac M1/M2, will this work?
+# A: Yes! Pure Python code works on all platforms.
+#    (If using optional packages, they may need separate setup)
+
+# ============================================================================
+# WHAT'S INCLUDED
+# ============================================================================
+
+# REQUIRED (No install needed):
+# - Python 3.8+ standard library
+
+# OPTIONAL (Uncomment to enable):
+# - anthropic: Claude API integration
+# - sentence-transformers: Dense embeddings
+# - pandas: Data analysis
+# - fastapi: REST API
+# - jupyter: Notebooks
+# - pytest: Testing framework
+
+# ============================================================================
+# FILE PURPOSES
+# ============================================================================
+
+# This file exists for documentation.
+# The base assignment does NOT require any installations.
+# Leave as-is for base assignment.
+# Uncomment packages only if you're extending the project.
+
+# ============================================================================
